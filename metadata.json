@@ -1,0 +1,10 @@
+{
+  "name": "VERDE PREMIER",
+  "description": "Sistema profesional de punto de venta (POS) y Kiosco para farmacias, con gestión de inventario de medicamentos, categorías de salud y cuidado personal.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

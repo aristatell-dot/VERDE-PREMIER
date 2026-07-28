@@ -1,0 +1,119 @@
+41:var set_ansi = function(cp) { if(VALID_ANSI.indexOf(cp) == -1) return; current_ansi = CS2CP[0] = cp; };
+112:    e1 = Base64_map.indexOf(input.charAt(i++));
+113:    e2 = Base64_map.indexOf(input.charAt(i++));
+116:    e3 = Base64_map.indexOf(input.charAt(i++));
+121:    e4 = Base64_map.indexOf(input.charAt(i++));
+453:	return (o.indexOf(".") == -1) ? o : o.replace(/(?:\.0*|(\.\d*[1-9])0+)$/, "$1");
+458:	if(o.indexOf("E") == -1) return o;
+607:	var idx = fmt.indexOf("E") - fmt.indexOf(".") - 1;
+611:		var period = fmt.indexOf("."); if(period === -1) period=fmt.indexOf('E');
+615:		if(o.indexOf("e") === -1) {
+617:			if(o.indexOf(".") === -1) o = o.charAt(0) + "." + o.substr(1) + "E+" + (fakee - o.length+ee);
+676:	if(fmt.indexOf('%') !== -1) return write_num_pct(type, fmt, val);
+677:	if(fmt.indexOf('E') !== -1) return write_num_exp(fmt, val);
+687:	if(fmt.match(/^#+0+$/)) return sign + pad0r(aval,fmt.length - fmt.indexOf("0"));
+690:		return fmt.indexOf("0.") !== -1 ? o : o.replace(/^0\./,".");
+735:		ri = o.indexOf(".");
+736:		var lres = fmt.indexOf(".") - ri, rres = fmt.length - o.length - lres;
+765:	var idx = fmt.indexOf("E") - fmt.indexOf(".") - 1;
+769:		var period = fmt.indexOf("."); if(period === -1) period=fmt.indexOf('E');
+775:			if(o.indexOf(".") === -1) o = o.charAt(0) + "." + o.substr(1) + "E+" + (fakee - o.length+ee);
+792:	if(fmt.indexOf('%') !== -1) return write_num_pct2(type, fmt, val);
+793:	if(fmt.indexOf('E') !== -1) return write_num_exp2(fmt, val);
+803:	if(fmt.match(/^#+0+$/)) return sign + pad0(aval,fmt.length - fmt.indexOf("0"));
+808:		return fmt.indexOf("0.") !== -1 ? o : o.replace(/^0\./,".");
+853:		ri = o.indexOf(".");
+854:		var lres = fmt.indexOf(".") - ri, rres = fmt.length - o.length - lres;
+918:				while(i < fmt.length && ("0#?.,E+-%".indexOf(c=fmt.charAt(++i)) > -1 || (c=='\\' && fmt.charAt(i+1) == "-" && "0#".indexOf(fmt.charAt(i+2))>-1))){/* empty */}
+924:				while(i < fmt.length && "0123456789".indexOf(fmt.charAt(++i)) > -1){/* empty */} break;
+982:				} else if(o.indexOf("$") > -1) {
+995:				o = c; while(++i < fmt.length && "0#?.,E+-%".indexOf(c=fmt.charAt(i)) > -1) o += c;
+1003:				o = c; while(i < fmt.length && "0123456789".indexOf(fmt.charAt(++i)) > -1) o+=fmt.charAt(i);
+1008:				if(",$-+/():!^&'~{}<>=€acfijklopqrtuvwxzP".indexOf(c) === -1) throw new Error('unrecognized character ' + c + ' in ' + fmt);
+1086:		for(i=0; i < out.length; ++i) if(out[i] != null && out[i].t != 't' && out[i].v.indexOf(".") > -1) { decpt = i; break; }
+1088:		if(decpt === out.length && ostr.indexOf("E") === -1) {
+1090:				if(out[i] == null || 'n?'.indexOf(out[i].t) === -1) continue;
+1099:		else if(decpt !== out.length && ostr.indexOf("E") === -1) {
+1100:			jj = ostr.indexOf(".")-1;
+1102:				if(out[i] == null || 'n?'.indexOf(out[i].t) === -1) continue;
+1103:				j=out[i].v.indexOf(".")>-1&&i===decpt?out[i].v.indexOf(".")-1:out[i].v.length-1;
+1113:			jj = ostr.indexOf(".")+1;
+1115:				if(out[i] == null || ('n?('.indexOf(out[i].t) === -1 && i !== decpt)) continue;
+1116:				j=out[i].v.indexOf(".")>-1&&i===decpt?out[i].v.indexOf(".")+1:0;
+1127:	for(i=0; i<out.length; ++i) if(out[i] != null && 'n?'.indexOf(out[i].t)>-1) {
+1153:	var l = fmt.length, lat = fmt[l-1].indexOf("@");
+1164:	if(fmt[0].indexOf("[") === -1 && fmt[1].indexOf("[") === -1) return [l, ff];
+1407:	if(p.charAt(p.length - 1) == "/") return (p.slice(0,-1).indexOf("/") === -1) ? p : dirname(p.slice(0, -1));
+2074:	else k = path.indexOf("/") !== -1;
+2076:	var w = k === true ? UCFullPaths.indexOf(UCPath) : UCPaths.indexOf(UCPath);
+2940:		row = row.slice(row.indexOf("file"));
+3257:		if(str.indexOf("" + s) > -1) return d;
+3262:	if(str.indexOf("Z") > -1) out = new Date(out.getTime() - out.getTimezoneOffset() * 60 * 1000);
+3329:		if(lower.length > 3 && lower_months.indexOf(lower) == -1) return n;
+3472:			if(q.indexOf("_") > 0) q = q.slice(0, q.indexOf("_")); // from ods
+3502:		var s = text + '', i = s.indexOf("<![CDATA[");
+3503:		if(i == -1) return s.replace(encregex, function($$, $1) { return encodings[$$]||String.fromCharCode(parseInt($1,$$.indexOf("x")>-1?16:10))||$$; }).replace(coderegex,function(m,c) {return String.fromCharCode(parseInt(c,16));});
+3504:		var j = s.indexOf("]]>");
+3856:				if(this.lens && this.lens.indexOf(loc) !== -1) {
+3874:				if(this.lens && this.lens.indexOf(loc) !== -1) {
+4118:	var idx = range.indexOf(":");
+5287:	else if([RELS.HLINK, RELS.XPATH, RELS.XMISS].indexOf(relobj.Type) > -1) relobj.TargetMode = "External";
+5379:		var g = "(?:"+ f[0].slice(0,f[0].indexOf(":")) +":)"+ f[0].slice(f[0].indexOf(":")+1);
+5560:			default: if (x.indexOf('<vt:') === 0) {
+5820:	if(t !== type && VT_CUSTOM.indexOf(type)===-1 && !((type & 0xFFFE) == 0x101E && (t & 0xFFFE) == 0x101E)) throw new Error('Expected type ' + type + ' saw ' + t);
+5994:		if(XLSPSSkip.indexOf(entries[i][0]) > -1 || PseudoPropsPairs.indexOf(entries[i][0]) > -1) continue;
+6297:	var hashidx = Target.indexOf("#");
+7188:	if([0,5,7,11,12,14].indexOf(ot) == -1) blob.l += 6;
+7692:		if(headers.indexOf(headers[i]) !== i) for(j=0; j<1024;++j)
+7693:			if(headers.indexOf(headers[i] + "_" + j) == -1) { headers[i] += "_" + j; break; }
+8264:			idx = lines[R].indexOf(" ");
+8393:		if(str.indexOf("\t") >= 0 || str.indexOf(",") >= 0 || str.indexOf(";") >= 0) return dsv_to_sheet_str(str, opts);
+9463:		z.t = unescapexml(utf8read(x.slice(x.indexOf(">")+1).split(/<\/(?:\w+:)?t>/)[0]||""));
+10951:					themes.themeElements.clrScheme[XLSXThemeClrScheme.indexOf(y[0])] = color;
+11718:		if(iauthor.indexOf(a) == -1) {
+11722:		if(w.T && w.ID && iauthor.indexOf("tc=" + w.ID) == -1) {
+11733:		if(d[1][0] && d[1][0].T && d[1][0].ID) lastauthor = iauthor.indexOf("tc=" + d[1][0].ID);
+11735:			if(c.a) lastauthor = iauthor.indexOf(escapexml(c.a));
+11798:			if(c.a && people.indexOf(c.a) == -1) people.push(c.a);
+11806:			if(c.a) tcopts.personId = "{54EE7950-7262-4200-6969-" + ("000000000000" + people.indexOf(c.a)).slice(-12) + "}";
+11932:			if(iauthor.indexOf(c.a) > -1) return;
+11942:			c.iauthor = iauthor.indexOf(c.a);
+13055:		if(opts.biff != 3) if(last_sp >= 0 && PtgNonDisp.indexOf(formula[0][ff][0]) == -1) {
+14569:		merges[ridx] = safe_decode_range(_merge[ridx].slice(_merge[ridx].indexOf("\"")+1));
+14611:	parse_ws_xml_sheetpr(sheetPr.slice(0, sheetPr.indexOf(">")), s, wb, idx);
+14894:					if(cref[0].indexOf('t="array"') > -1) {
+14896:						if(p.F.indexOf(":") > -1) arrayf.push([safe_decode_range(p.F), p.F]);
+14897:					} else if(cref[0].indexOf('t="shared"') > -1) {
+15111:			if((relc = l[1].Target.indexOf("#")) > -1) rel.location = escapexml(l[1].Target.slice(relc+1));
+15525:	var locidx = l[1].Target.indexOf("#");
+16455:		if(n.indexOf(c) == -1) return;
+16632:	if(XMLNS_main.indexOf(wb.xmlns) === -1) throw new Error("Unknown Namespace: " + wb.xmlns);
+17122:if((j=y[1].indexOf(":")) === -1) z[y[1]] = y[2].slice(1,y[2].length-1);
+17138:if((j=y[1].indexOf(":")) === -1) z[y[1]] = y[2].slice(1,y[2].length-1);
+17224:			cell.v = (xml.indexOf("<") > -1 ? unescapexml(ss||xml).replace(/<.*?>/g, "") : cell.r); // todo: BR etc
+17289:	if((opening.indexOf(">") & 1023) > Math.min((opening.indexOf(",") & 1023), (opening.indexOf(";")&1023))) { var _o = dup(opts); _o.type = "string"; return PRN.to_workbook(str, _o); }
+17290:	if(opening.indexOf("<?xml") == -1) ["html", "table", "head", "meta", "script", "style", "div"].forEach(function(tag) { if(opening.indexOf("<" + tag) >= 0) ishtml = true; });
+18398:	while(next != null && CONTINUE_RT.indexOf(nextrt) > -1) {
+18569:if(file_depth == 0 && [0x0009, 0x0209, 0x0409, 0x0809].indexOf(last_RT) === -1 /* 'BOF' */) continue;
+18993:		if(XLSPSSkip.indexOf(CEntries[i][0]) > -1 || PseudoPropsPairs.indexOf(CEntries[i][0]) > -1) continue;
+20816:			while(m.charAt(0) == "<" && (cc = m.indexOf(">")) > -1) m = m.slice(cc+1);
+20821:			var tag = parsexmltag(cell.slice(0, cell.indexOf(">")));
+21407:				if(['master-styles'].indexOf(state[state.length-1][0]) > -1) break;
+21539:					if(atag.Target.charAt(0) == "#" && atag.Target.indexOf(".") > -1) {
+22395:      if (sst.indexOf(cell.v) == -1)
+22398:      dv.setUint32(l, sst.indexOf(cell.v), true);
+22425:      if (sst.indexOf(cell.v) == -1)
+22428:      dv.setUint32(l, sst.indexOf(cell.v), true);
+23034:	if(RELS.WS.indexOf(n) > -1) return "sheet";
+23349:	var vbafmt = VBAFMTS.indexOf(opts.bookType) > -1;
+23483:	var vbafmt = VBAFMTS.indexOf(opts.bookType) > -1;
+23732:	if(DBF_SUPPORTED_VERSIONS.indexOf(n[0]) > -1 && n[2] <= 12 && n[3] <= 31) return DBF.to_workbook(d, o);
+23859:		else idx = wb.SheetNames.indexOf(o.sheet);
+24042:			txt = '=' + val.f; if(txt.indexOf(",") >= 0) txt = '"' + txt.replace(qreg, '""') + '"';
+24102:				if(y.indexOf(":") == -1) y = y + ":" + y;
+24144:			if((C=hdr.indexOf(k)) == -1) hdr[C=hdr.length] = k;
+24204:		var idx = wb.SheetNames.indexOf(sh);
+24218:	if(!name) for(; i <= 0xFFFF; ++i, name = undefined) if(wb.SheetNames.indexOf(name = "Sheet" + i) == -1) break;
+24220:	if(roll && wb.SheetNames.indexOf(name) >= 0) {
+24224:		for(++i; i <= 0xFFFF; ++i) if(wb.SheetNames.indexOf(name = root + i) == -1) break;
+24227:	if(wb.SheetNames.indexOf(name) >= 0) throw new Error("Worksheet with name |" + name + "| already exists!");
